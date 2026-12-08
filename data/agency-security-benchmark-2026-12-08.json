@@ -1,0 +1,88 @@
+{
+  "schema": "momentum-ai.agency-web-security-benchmark/2026-12-08",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "measuredAt": "2026-12-08T04:05:54Z",
+  "proofId": "agency-passive-benchmark",
+  "methodology": "Strictly passive public UDP DNS (1.1.1.1/8.8.8.8) and read-only HTTPS GET checks across 3,793 discovered digital and ecommerce agencies; zero logins, zero intrusive scans, zero individual agency names published.",
+  "totals": {
+    "audited": 3793,
+    "liveHttp200to399": 3429
+  },
+  "metrics": [
+    {
+      "id": "dmarc_unenforced",
+      "label": "Zero DMARC enforcement (missing or p=none)",
+      "failing": 2408,
+      "denominator": 3429,
+      "pct": 70.2
+    },
+    {
+      "id": "dmarc_missing",
+      "label": "No DMARC TXT record published",
+      "failing": 692,
+      "denominator": 3429,
+      "pct": 20.2
+    },
+    {
+      "id": "dmarc_p_none",
+      "label": "DMARC stuck on monitoring only (p=none)",
+      "failing": 1716,
+      "denominator": 3429,
+      "pct": 50
+    },
+    {
+      "id": "missing_security_txt",
+      "label": "Missing /.well-known/security.txt",
+      "failing": 3169,
+      "denominator": 3429,
+      "pct": 92.4
+    },
+    {
+      "id": "missing_llms_txt",
+      "label": "Missing /llms.txt AI index",
+      "failing": 2017,
+      "denominator": 3429,
+      "pct": 58.8
+    },
+    {
+      "id": "missing_4plus_headers",
+      "label": "Missing 4 or more of 5 browser security headers",
+      "failing": 1817,
+      "denominator": 3429,
+      "pct": 53
+    },
+    {
+      "id": "missing_jsonld",
+      "label": "Zero JSON-LD structured data on homepage",
+      "failing": 950,
+      "denominator": 3429,
+      "pct": 27.7
+    },
+    {
+      "id": "spf_weak_or_missing",
+      "label": "Missing or permissive root SPF record",
+      "failing": 899,
+      "denominator": 3429,
+      "pct": 26.2
+    },
+    {
+      "id": "pitches_ai_with_gaps",
+      "label": "Pitches AI services while carrying 2+ live gaps",
+      "failing": 601,
+      "denominator": 3429,
+      "pct": 17.5
+    }
+  ],
+  "deepCdpSampleDec8": {
+    "proofId": "deep-cdp-passive-sample",
+    "domainsScanned": 8,
+    "preConsentMetaPixelFire": 1,
+    "unpinnedScripts11PlusNoSri": 3,
+    "wpRestUsersExposed": 4,
+    "exposedPublicSourceMaps": 1,
+    "agenciesWithExposedPortfolioClients": 4,
+    "portfolioClientSitesScanned": 7,
+    "portfolioClientSitesExposed": 6
+  }
+}

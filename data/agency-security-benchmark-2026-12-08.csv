@@ -1,0 +1,10 @@
+metric_id,label,failing_sites,live_sites_measured,pct_failing,measured_at,license
+dmarc_unenforced,"Zero DMARC enforcement (missing or p=none)",2408,3429,70.2,2026-12-08T04:05:54Z,CC BY 4.0
+dmarc_missing,"No DMARC TXT record published",692,3429,20.2,2026-12-08T04:05:54Z,CC BY 4.0
+dmarc_p_none,"DMARC stuck on monitoring only (p=none)",1716,3429,50,2026-12-08T04:05:54Z,CC BY 4.0
+missing_security_txt,"Missing /.well-known/security.txt",3169,3429,92.4,2026-12-08T04:05:54Z,CC BY 4.0
+missing_llms_txt,"Missing /llms.txt AI index",2017,3429,58.8,2026-12-08T04:05:54Z,CC BY 4.0
+missing_4plus_headers,"Missing 4 or more of 5 browser security headers",1817,3429,53,2026-12-08T04:05:54Z,CC BY 4.0
+missing_jsonld,"Zero JSON-LD structured data on homepage",950,3429,27.7,2026-12-08T04:05:54Z,CC BY 4.0
+spf_weak_or_missing,"Missing or permissive root SPF record",899,3429,26.2,2026-12-08T04:05:54Z,CC BY 4.0
+pitches_ai_with_gaps,"Pitches AI services while carrying 2+ live gaps",601,3429,17.5,2026-12-08T04:05:54Z,CC BY 4.0
